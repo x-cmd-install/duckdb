@@ -1,0 +1,204 @@
+about:
+  description: "DuckDB is a high-performance analytical database system"
+  license: MIT
+  homepage: http://www.duckdb.org
+  head: 2570708
+  archived: false
+  latestVersion: "v2.0.1"
+  latestRelease: "v2.0.1"
+  latestPrerelease: "v0.1.6"
+  collectedAt: 2026-12-02T23:42:24Z
+timeline:
+  created: 2018-06-26
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-20
+  lastRelease: 2026-11-20
+  lastPrerelease: 2020-04-05
+popularity:
+  star: 43641
+  watcher: 302
+  fork: 4239
+  release: 66
+  contributor: 771
+  pullRequest: 17225
+  issue: 8379
+language:
+  C++: 60634366
+  Python: 2372264
+  C: 2178538
+  Swift: 325723
+  CMake: 291665
+  HTML: 71156
+  Shell: 42368
+  Makefile: 42025
+  TSQL: 23099
+  CSS: 6204
+totalBytes: 65987408
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 1
+    mergedPR: 781
+    openPR: 282
+    closedIssue: 72
+    openIssue: 160
+    commit: 3583
+  last60d:
+    since: 2026-10-03
+    release: 2
+    mergedPR: 1659
+    openPR: 436
+    closedIssue: 253
+    openIssue: 342
+    commit: 8970
+  last90d:
+    since: 2026-09-03
+    release: 3
+    mergedPR: 2269
+    openPR: 494
+    closedIssue: 442
+    openIssue: 394
+    commit: 12209
+  last180d:
+    since: 2026-06-05
+    release: 6
+    mergedPR: 3473
+    openPR: 583
+    closedIssue: 938
+    openIssue: 501
+    commit: 18623
+  last360d:
+    since: 2025-12-07
+    release: 12
+    mergedPR: 5271
+    openPR: 588
+    closedIssue: 1375
+    openIssue: 604
+    commit: 28388
+  last720d:
+    since: 2024-12-12
+    release: 21
+    mergedPR: 7638
+    openPR: 588
+    closedIssue: 2419
+    openIssue: 671
+    commit: 44560
+total:
+  release: 66
+  mergedPR: 14248
+  openPR: 588
+  closedIssue: 7665
+  openIssue: 714
+  commit: 96889
+---
+path: /home/runner/.x-repo/github.com/duckdb/duckdb
+collectedAt: 2026-12-02T23:43:51Z
+loc:
+  Cpp:
+    code: 866447
+    comments: 73500
+    blanks: 102267
+    files: 2616
+  CppHeader:
+    code: 264014
+    comments: 46225
+    blanks: 40742
+    files: 1930
+  CHeader:
+    code: 84767
+    comments: 61133
+    blanks: 14858
+    files: 457
+  Python:
+    code: 47052
+    comments: 1474
+    blanks: 7041
+    files: 214
+  Sql:
+    code: 44087
+    comments: 232
+    blanks: 518
+    files: 609
+  Yaml:
+    code: 35365
+    comments: 1317
+    blanks: 1278
+    files: 87
+  C:
+    code: 26200
+    comments: 4434
+    blanks: 4053
+    files: 68
+  Json:
+    code: 19621
+    comments: 0
+    blanks: 28
+    files: 178
+  CMake:
+    code: 7770
+    comments: 399
+    blanks: 620
+    files: 260
+  Swift:
+    code: 5491
+    comments: 2491
+    blanks: 1015
+    files: 47
+  Sh:
+    code: 937
+    comments: 171
+    blanks: 217
+    files: 20
+  Makefile:
+    code: 902
+    comments: 28
+    blanks: 173
+    files: 3
+  Autoconf:
+    code: 737
+    comments: 284
+    blanks: 312
+    files: 55
+  Thrift:
+    code: 354
+    comments: 814
+    blanks: 166
+    files: 1
+  Css:
+    code: 335
+    comments: 1
+    blanks: 56
+    files: 1
+  Toml:
+    code: 59
+    comments: 8
+    blanks: 6
+    files: 2
+  Html:
+    code: 47
+    comments: 0
+    blanks: 4
+    files: 1
+  Svg:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 4
+  Markdown:
+    code: 0
+    comments: 3289
+    blanks: 1098
+    files: 51
+  Text:
+    code: 0
+    comments: 350
+    blanks: 62
+    files: 13
+total:
+  code: 1405732
+  comments: 196287
+  blanks: 174604
+  files: 6617
+---
+
+---
