@@ -14,14 +14,14 @@ x install duckdb
 
 ## Code insight
 
-Total: **1,417,758** lines of code across **5873** files in the top 5 languages.
+Total: **1,413,096** lines of code across **5878** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 877,775 | 74,050 | 103,114 | 2645 |
-| CppHeader | 265,526 | 46,725 | 41,077 | 1946 |
+| Cpp | 873,712 | 73,754 | 102,202 | 2649 |
+| CppHeader | 264,937 | 46,355 | 40,876 | 1947 |
 | CHeader | 84,768 | 61,135 | 14,858 | 457 |
-| Python | 47,572 | 1,476 | 7,085 | 216 |
+| Python | 47,569 | 1,476 | 7,085 | 216 |
 | Sql | 44,087 | 232 | 518 | 609 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,417,758** lines of code across **5873** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.1` (2026-11-20)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 43,751 · **Forks**: 4,257 · **Open issues**: 8,400 · **Contributors**: 775
+- **Stars**: 43,784 · **Forks**: 4,261 · **Open issues**: 8,401 · **Contributors**: 775
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 14328 · **Open PRs**: 628 · **Closed issues**: 7683 · **Open issues**: 717 · **Commits**: 97351
+- **Releases**: 66 · **Merged PRs**: 14332 · **Open PRs**: 633 · **Closed issues**: 7683 · **Open issues**: 718 · **Commits**: 97377
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 768 | 301 | 76 | 154 | 4031 |
-| last60d | 2026-10-06 | 2 | 1623 | 470 | 256 | 342 | 9420 |
-| 90d | 2026-09-06 | 3 | 2314 | 533 | 441 | 397 | 12661 |
-| last180d | 2026-06-08 | 6 | 3529 | 623 | 944 | 502 | 19075 |
-| 360d | 2025-12-10 | 11 | 5323 | 628 | 1385 | 604 | 28840 |
-| last720d | 2024-12-15 | 21 | 7700 | 628 | 2422 | 674 | 44877 |
+| 30d | 2026-11-06 | 1 | 736 | 282 | 73 | 152 | 2996 |
+| last60d | 2026-10-07 | 2 | 1587 | 471 | 251 | 339 | 7884 |
+| 90d | 2026-09-07 | 3 | 2291 | 535 | 434 | 397 | 11868 |
+| last180d | 2026-06-09 | 6 | 3510 | 628 | 937 | 503 | 18494 |
+| 360d | 2025-12-11 | 11 | 5314 | 633 | 1382 | 605 | 28502 |
+| last720d | 2024-12-16 | 21 | 7692 | 633 | 2418 | 675 | 44900 |
 
 ## Release assets
 
@@ -90,6 +90,20 @@ Total: **1,417,758** lines of code across **5873** files in the top 5 languages.
 | [duckdb-static-libs-windows-mingw.tar.gz](https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-static-libs-windows-mingw.tar.gz) | 34.0 MiB | `native/win/x64` |
 | [libduckdb-src.zip](https://github.com/duckdb/duckdb/releases/download/v2.0.1/libduckdb-src.zip) | 180.8 KiB | `other` |
 
+## Distribution status
+
+Reported by **85** distros on [repology.org](https://repology.org/project/duckdb). **14** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.0.0` | ⚠️ outdated |
+| Debian 14 | `2.0.0` | ⚠️ outdated |
+| Arch | `2.0.1` | ✅ latest |
+| Homebrew | `2.0.1` | ✅ latest |
+| Nix unstable | `1.5.5` | ⚠️ outdated |
+| Void | `1.5.6` | ⚠️ outdated |
+| Alpine edge | `1.5.6` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `duckdb` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +113,4 @@ Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:52:31Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:32:16Z._
