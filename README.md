@@ -14,12 +14,12 @@ x install duckdb
 
 ## Code insight
 
-Total: **1,468,397** lines of code across **5917** files in the top 5 languages.
+Total: **1,468,623** lines of code across **5917** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 913,434 | 75,992 | 104,839 | 2697 |
-| CppHeader | 270,063 | 47,861 | 41,527 | 1955 |
+| Cpp | 913,654 | 76,001 | 104,849 | 2697 |
+| CppHeader | 270,069 | 47,862 | 41,528 | 1955 |
 | CHeader | 86,652 | 64,239 | 15,123 | 457 |
 | Python | 50,702 | 1,554 | 7,386 | 223 |
 | Sql | 43,478 | 232 | 517 | 585 |
@@ -38,22 +38,22 @@ Total: **1,468,397** lines of code across **5917** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,991 · **Forks**: 4,302 · **Open issues**: 8,456 · **Contributors**: 779
+- **Stars**: 43,936 · **Forks**: 4,306 · **Open issues**: 8,474 · **Contributors**: 779
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 14509 · **Open PRs**: 437 · **Closed issues**: 7844 · **Open issues**: 612 · **Commits**: 98421
+- **Releases**: 66 · **Merged PRs**: 14512 · **Open PRs**: 440 · **Closed issues**: 7844 · **Open issues**: 630 · **Commits**: 98435
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 787 | 309 | 105 | 142 | 4001 |
-| last60d | 2026-10-12 | 2 | 1603 | 410 | 323 | 288 | 8912 |
-| 90d | 2026-09-12 | 3 | 2348 | 425 | 512 | 334 | 12901 |
-| last180d | 2026-06-14 | 6 | 3626 | 436 | 1064 | 420 | 19528 |
-| 360d | 2025-12-16 | 11 | 5450 | 437 | 1522 | 506 | 29536 |
-| last720d | 2024-12-21 | 21 | 7842 | 437 | 2566 | 571 | 45733 |
+| 30d | 2026-11-12 | 1 | 756 | 314 | 104 | 157 | 4015 |
+| last60d | 2026-10-13 | 2 | 1506 | 413 | 313 | 304 | 8926 |
+| 90d | 2026-09-13 | 3 | 2344 | 428 | 510 | 350 | 12915 |
+| last180d | 2026-06-15 | 6 | 3613 | 439 | 1062 | 438 | 19542 |
+| 360d | 2025-12-17 | 11 | 5445 | 440 | 1519 | 524 | 29550 |
+| last720d | 2024-12-22 | 21 | 7845 | 440 | 2565 | 589 | 45747 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:38:51Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:33:51Z._
