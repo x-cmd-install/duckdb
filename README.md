@@ -38,22 +38,22 @@ Total: **1,468,623** lines of code across **5917** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,936 · **Forks**: 4,306 · **Open issues**: 8,474 · **Contributors**: 779
+- **Stars**: 43,960 · **Forks**: 4,312 · **Open issues**: 8,488 · **Contributors**: 779
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 14512 · **Open PRs**: 440 · **Closed issues**: 7844 · **Open issues**: 630 · **Commits**: 98435
+- **Releases**: 66 · **Merged PRs**: 14512 · **Open PRs**: 464 · **Closed issues**: 7844 · **Open issues**: 644 · **Commits**: 98435
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 756 | 314 | 104 | 157 | 4015 |
-| last60d | 2026-10-13 | 2 | 1506 | 413 | 313 | 304 | 8926 |
-| 90d | 2026-09-13 | 3 | 2344 | 428 | 510 | 350 | 12915 |
-| last180d | 2026-06-15 | 6 | 3613 | 439 | 1062 | 438 | 19542 |
-| 360d | 2025-12-17 | 11 | 5445 | 440 | 1519 | 524 | 29550 |
-| last720d | 2024-12-22 | 21 | 7845 | 440 | 2565 | 589 | 45747 |
+| 30d | 2026-11-13 | 1 | 722 | 333 | 101 | 165 | 2957 |
+| last60d | 2026-10-14 | 2 | 1474 | 435 | 298 | 316 | 7628 |
+| 90d | 2026-09-14 | 3 | 2321 | 452 | 504 | 363 | 12036 |
+| last180d | 2026-06-16 | 6 | 3593 | 463 | 1060 | 452 | 19135 |
+| 360d | 2025-12-18 | 11 | 5437 | 464 | 1517 | 536 | 29321 |
+| last720d | 2024-12-23 | 21 | 7838 | 464 | 2560 | 603 | 45747 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:33:51Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:49:18Z._
