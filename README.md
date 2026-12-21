@@ -38,22 +38,22 @@ Total: **1,483,602** lines of code across **5959** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 44,158 · **Forks**: 4,366 · **Open issues**: 8,588 · **Contributors**: 785
+- **Stars**: 44,192 · **Forks**: 4,375 · **Open issues**: 8,601 · **Contributors**: 785
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 14670 · **Open PRs**: 485 · **Closed issues**: 7866 · **Open issues**: 722 · **Commits**: 99518
+- **Releases**: 66 · **Merged PRs**: 14670 · **Open PRs**: 501 · **Closed issues**: 7866 · **Open issues**: 735 · **Commits**: 99518
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 670 | 336 | 83 | 234 | 3020 |
-| last60d | 2026-10-21 | 2 | 1465 | 450 | 268 | 363 | 7565 |
-| 90d | 2026-09-21 | 3 | 2304 | 472 | 487 | 434 | 12413 |
-| last180d | 2026-06-23 | 4 | 3683 | 484 | 1066 | 532 | 19665 |
-| 360d | 2025-12-25 | 11 | 5568 | 485 | 1528 | 617 | 30245 |
-| last720d | 2024-12-30 | 21 | 7980 | 485 | 2569 | 680 | 46745 |
+| 30d | 2026-11-21 | 0 | 660 | 348 | 81 | 243 | 3020 |
+| last60d | 2026-10-22 | 1 | 1441 | 463 | 241 | 361 | 7565 |
+| 90d | 2026-09-22 | 3 | 2277 | 488 | 481 | 446 | 12413 |
+| last180d | 2026-06-24 | 4 | 3673 | 500 | 1064 | 544 | 19665 |
+| 360d | 2025-12-26 | 11 | 5566 | 501 | 1527 | 629 | 30245 |
+| last720d | 2024-12-31 | 21 | 7979 | 501 | 2565 | 693 | 46699 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:33:09Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:06:30Z._
