@@ -38,22 +38,22 @@ x install duckdb
 
 ## 流行度
 
-- **Star**: 44,448 · **Fork**: 4,420 · **开放 issue**: 8,675 · **贡献者**: 803
+- **Star**: 44,490 · **Fork**: 4,433 · **开放 issue**: 8,687 · **贡献者**: 803
 
 ## 累计统计
 
-- **发布数**: 66 · **已合并 PR**: 14758 · **开放 PR**: 570 · **已关闭 issue**: 7889 · **开放 issue**: 786 · **提交数**: 100025
+- **发布数**: 66 · **已合并 PR**: 14758 · **开放 PR**: 586 · **已关闭 issue**: 7889 · **开放 issue**: 798 · **提交数**: 100025
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 577 | 388 | 73 | 280 | 3433 |
-| last60d | 2026-10-27 | 1 | 1421 | 522 | 210 | 389 | 8052 |
-| 90d | 2026-09-27 | 3 | 2281 | 555 | 461 | 492 | 12902 |
-| last180d | 2026-06-29 | 4 | 3703 | 569 | 1078 | 596 | 20154 |
-| 360d | 2025-12-31 | 11 | 5633 | 570 | 1540 | 682 | 30734 |
-| last720d | 2025-01-05 | 21 | 8048 | 570 | 2573 | 745 | 47065 |
+| 30d | 2026-11-27 | 0 | 536 | 398 | 72 | 287 | 2358 |
+| last60d | 2026-10-28 | 1 | 1388 | 535 | 203 | 392 | 7066 |
+| 90d | 2026-09-28 | 3 | 2266 | 571 | 453 | 504 | 12395 |
+| last180d | 2026-06-30 | 4 | 3688 | 585 | 1076 | 607 | 19673 |
+| 360d | 2026-01-01 | 11 | 5631 | 586 | 1539 | 694 | 30529 |
+| last720d | 2025-01-06 | 21 | 8038 | 586 | 2572 | 757 | 47060 |
 
 ## Release 资产
 
@@ -90,6 +90,21 @@ x install duckdb
 | [duckdb-static-libs-windows-mingw.tar.gz](https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-static-libs-windows-mingw.tar.gz) | 34.0 MiB | `native/win/x64` |
 | [libduckdb-src.zip](https://github.com/duckdb/duckdb/releases/download/v2.0.1/libduckdb-src.zip) | 180.8 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/duckdb) 上共有 **86** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**41** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.0.0` | ⚠️ outdated |
+| Debian 14 | `2.0.0` | ⚠️ outdated |
+| Arch | `2.0.1` | ✅ latest |
+| Homebrew | `2.0.1` | ✅ latest |
+| Nix unstable | `1.5.5` | ⚠️ outdated |
+| Void | `1.5.6` | ⚠️ outdated |
+| Alpine edge | `1.5.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.5.6` | ⚠️ outdated |
+
 ## 改进这些数据
 
 duckdb 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `duckdb` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -99,4 +114,4 @@ duckdb 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:30:18Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:20:46Z._
