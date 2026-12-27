@@ -1,4 +1,4 @@
-- repo: arch
+- repo: manjaro_unstable
   subrepo: extra
   srcname: duckdb
   binname: duckdb
@@ -18,6 +18,17 @@
   origversion: 2.0.1-1
   status: newest
   summary: An analytical in-process SQL database management system Python API
+  licenses:
+    - MIT
+- repo: arch
+  subrepo: extra
+  srcname: duckdb
+  binname: duckdb
+  visiblename: duckdb
+  version: 2.0.1
+  origversion: 2.0.1-1
+  status: newest
+  summary: An analytical in-process SQL database management system
   licenses:
     - MIT
 - repo: chocolatey
@@ -95,23 +106,23 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: duckdb
-  binname: python-duckdb
-  visiblename: python-duckdb
+  binname: duckdb
+  visiblename: duckdb
   version: 2.0.1
   origversion: 2.0.1-1
   status: newest
-  summary: An analytical in-process SQL database management system Python API
+  summary: An analytical in-process SQL database management system
   licenses:
     - MIT
 - repo: manjaro_stable
   subrepo: extra
   srcname: duckdb
-  binname: duckdb
-  visiblename: duckdb
+  binname: python-duckdb
+  visiblename: python-duckdb
   version: 2.0.1
   origversion: 2.0.1-1
   status: newest
-  summary: An analytical in-process SQL database management system
+  summary: An analytical in-process SQL database management system Python API
   licenses:
     - MIT
 - repo: manjaro_testing
@@ -126,28 +137,6 @@
   licenses:
     - MIT
 - repo: manjaro_testing
-  subrepo: extra
-  srcname: duckdb
-  binname: duckdb
-  visiblename: duckdb
-  version: 2.0.1
-  origversion: 2.0.1-1
-  status: newest
-  summary: An analytical in-process SQL database management system
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: duckdb
-  binname: python-duckdb
-  visiblename: python-duckdb
-  version: 2.0.1
-  origversion: 2.0.1-1
-  status: newest
-  summary: An analytical in-process SQL database management system Python API
-  licenses:
-    - MIT
-- repo: manjaro_unstable
   subrepo: extra
   srcname: duckdb
   binname: duckdb
@@ -219,6 +208,70 @@
     - teaguesterling@spack
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: duckdb
+  binname: python-duckdb
+  visiblename: python-duckdb
+  version: 2.0.1
+  origversion: 2.0.1-1
+  status: newest
+  summary: An analytical in-process SQL database management system Python API
+  licenses:
+    - MIT
+- repo: pkgsrc_2026_3
+  srcname: databases/duckdb
+  binname: duckdb
+  visiblename: databases/duckdb
+  version: 1.5.5
+  origversion: null
+  status: outdated
+  summary: In-process SQL OLAP database management system
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - databases
+  vulnerable: true
+- repo: xrepo
+  srcname: duckdb
+  visiblename: duckdb
+  version: 1.5.0
+  origversion: null
+  status: legacy
+  summary: DuckDB is an in-process SQL OLAP Database Management System
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: xrepo
+  srcname: duckdb
+  visiblename: duckdb
+  version: 1.5.2
+  origversion: null
+  status: legacy
+  summary: DuckDB is an in-process SQL OLAP Database Management System
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: xrepo
+  srcname: duckdb
+  visiblename: duckdb
+  version: 1.5.4
+  origversion: null
+  status: legacy
+  summary: DuckDB is an in-process SQL OLAP Database Management System
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: xrepo
+  srcname: duckdb
+  visiblename: duckdb
+  version: 1.5.5
+  origversion: null
+  status: outdated
+  summary: DuckDB is an in-process SQL OLAP Database Management System
+  licenses:
+    - MIT
+  vulnerable: true
 - repo: alpine_3_25
   subrepo: community
   srcname: duckdb
@@ -230,16 +283,6 @@
   summary: High-performance analytical database system
   maintainers:
     - badfunkstripe@gmail.com
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: xrepo
-  srcname: duckdb
-  visiblename: duckdb
-  version: 1.2.1
-  origversion: null
-  status: legacy
-  summary: DuckDB is an in-process SQL OLAP Database Management System
   licenses:
     - MIT
   vulnerable: true
@@ -326,23 +369,6 @@
     - badfunkstripe@gmail.com
   licenses:
     - MIT
-  vulnerable: true
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: duckdb
-  binnames:
-    - duckdb
-    - libduckdb2.0
-    - libduckdb-dev
-  visiblename: duckdb
-  version: 2.0.0
-  origversion: 2.0.0+dfsg2-2
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - domibel@debian.org
-  categories:
-    - database
   vulnerable: true
 - repo: alpine_edge
   subrepo: community
@@ -481,6 +507,23 @@
   categories:
     - database
   vulnerable: true
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: duckdb
+  binnames:
+    - duckdb
+    - libduckdb2.0
+    - libduckdb-dev
+  visiblename: duckdb
+  version: 2.0.0
+  origversion: 2.0.0+dfsg2-2
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - domibel@debian.org
+  categories:
+    - database
+  vulnerable: true
 - repo: exherbo
   subrepo: CleverCloud
   srcname: dev-db/duckdb
@@ -590,20 +633,6 @@
   categories:
     - dev-db
   vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: duckdb
-  binname: duckdb
-  visiblename: duckdb
-  version: 1.5.6
-  origversion: 1.5.6_1
-  status: outdated
-  summary: In-process SQL OLAP database management system
-  maintainers:
-    - pangolin@vivaldi.net
-  licenses:
-    - MIT
-  vulnerable: true
 - repo: nix_stable_24_05
   srcname: duckdb
   visiblename: duckdb
@@ -692,6 +721,7 @@
   status: outdated
   summary: Embeddable SQL OLAP Database Management System
   maintainers:
+    - prayag.bhakar@gmail.com
     - cameronraysmith@gmail.com
     - chris.ostrouchov@gmail.com
     - cpcloud@github
@@ -735,19 +765,6 @@
   binname: duckdb
   visiblename: databases/duckdb
   version: 1.5.3
-  origversion: null
-  status: outdated
-  summary: In-process SQL OLAP database management system
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - databases
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: databases/duckdb
-  binname: duckdb
-  visiblename: databases/duckdb
-  version: 1.5.5
   origversion: null
   status: outdated
   summary: In-process SQL OLAP database management system
@@ -837,6 +854,20 @@
   origversion: 1.5.6_1
   status: outdated
   summary: In-process SQL OLAP database management system - python bindings
+  maintainers:
+    - pangolin@vivaldi.net
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: duckdb
+  binname: duckdb
+  visiblename: duckdb
+  version: 1.5.6
+  origversion: 1.5.6_1
+  status: outdated
+  summary: In-process SQL OLAP database management system
   maintainers:
     - pangolin@vivaldi.net
   licenses:
@@ -939,6 +970,16 @@
 - repo: xrepo
   srcname: duckdb
   visiblename: duckdb
+  version: 1.2.1
+  origversion: null
+  status: legacy
+  summary: DuckDB is an in-process SQL OLAP Database Management System
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: xrepo
+  srcname: duckdb
+  visiblename: duckdb
   version: 1.2.2
   origversion: null
   status: legacy
@@ -1002,46 +1043,6 @@
   version: 1.4.4
   origversion: null
   status: legacy
-  summary: DuckDB is an in-process SQL OLAP Database Management System
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: xrepo
-  srcname: duckdb
-  visiblename: duckdb
-  version: 1.5.0
-  origversion: null
-  status: legacy
-  summary: DuckDB is an in-process SQL OLAP Database Management System
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: xrepo
-  srcname: duckdb
-  visiblename: duckdb
-  version: 1.5.2
-  origversion: null
-  status: legacy
-  summary: DuckDB is an in-process SQL OLAP Database Management System
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: xrepo
-  srcname: duckdb
-  visiblename: duckdb
-  version: 1.5.4
-  origversion: null
-  status: legacy
-  summary: DuckDB is an in-process SQL OLAP Database Management System
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: xrepo
-  srcname: duckdb
-  visiblename: duckdb
-  version: 1.5.5
-  origversion: null
-  status: outdated
   summary: DuckDB is an in-process SQL OLAP Database Management System
   licenses:
     - MIT
