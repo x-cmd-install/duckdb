@@ -38,22 +38,22 @@ Total: **1,492,872** lines of code across **5986** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 44,490 · **Forks**: 4,433 · **Open issues**: 8,687 · **Contributors**: 803
+- **Stars**: 44,540 · **Forks**: 4,439 · **Open issues**: 8,696 · **Contributors**: 803
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 14758 · **Open PRs**: 586 · **Closed issues**: 7889 · **Open issues**: 798 · **Commits**: 100025
+- **Releases**: 66 · **Merged PRs**: 14758 · **Open PRs**: 590 · **Closed issues**: 7889 · **Open issues**: 807 · **Commits**: 100025
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 536 | 398 | 72 | 287 | 2358 |
-| last60d | 2026-10-28 | 1 | 1388 | 535 | 203 | 392 | 7066 |
-| 90d | 2026-09-28 | 3 | 2266 | 571 | 453 | 504 | 12395 |
-| last180d | 2026-06-30 | 4 | 3688 | 585 | 1076 | 607 | 19673 |
-| 360d | 2026-01-01 | 11 | 5631 | 586 | 1539 | 694 | 30529 |
-| last720d | 2025-01-06 | 21 | 8038 | 586 | 2572 | 757 | 47060 |
+| 30d | 2026-11-28 | 0 | 522 | 400 | 66 | 294 | 2358 |
+| last60d | 2026-10-29 | 1 | 1357 | 534 | 196 | 397 | 7066 |
+| 90d | 2026-09-29 | 2 | 2249 | 575 | 447 | 512 | 12395 |
+| last180d | 2026-07-01 | 4 | 3678 | 589 | 1072 | 616 | 19673 |
+| 360d | 2026-01-02 | 11 | 5625 | 590 | 1537 | 703 | 30529 |
+| last720d | 2025-01-07 | 21 | 8022 | 590 | 2565 | 765 | 47015 |
 
 ## Release assets
 
@@ -90,21 +90,6 @@ Total: **1,492,872** lines of code across **5986** files in the top 5 languages.
 | [duckdb-static-libs-windows-mingw.tar.gz](https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-static-libs-windows-mingw.tar.gz) | 34.0 MiB | `native/win/x64` |
 | [libduckdb-src.zip](https://github.com/duckdb/duckdb/releases/download/v2.0.1/libduckdb-src.zip) | 180.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **86** distros on [repology.org](https://repology.org/project/duckdb). **20** are ✅ on the latest upstream release, **41** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.0.0` | ⚠️ outdated |
-| Debian 14 | `2.0.0` | ⚠️ outdated |
-| Arch | `2.0.1` | ✅ latest |
-| Homebrew | `2.0.1` | ✅ latest |
-| Nix unstable | `1.5.5` | ⚠️ outdated |
-| Void | `1.5.6` | ⚠️ outdated |
-| Alpine edge | `1.5.6` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.5.6` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `duckdb` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +99,4 @@ Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:20:46Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:15:19Z._
