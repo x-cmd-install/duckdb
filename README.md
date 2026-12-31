@@ -14,14 +14,14 @@ x install duckdb
 
 ## Code insight
 
-Total: **1,495,988** lines of code across **5997** files in the top 5 languages.
+Total: **1,498,523** lines of code across **6003** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 935,548 | 77,458 | 105,805 | 2725 |
-| CppHeader | 273,288 | 49,876 | 41,789 | 1996 |
+| Cpp | 936,927 | 77,466 | 105,936 | 2728 |
+| CppHeader | 273,338 | 49,883 | 41,791 | 1996 |
 | CHeader | 85,946 | 64,874 | 15,151 | 455 |
-| Python | 52,051 | 1,573 | 7,525 | 229 |
+| Python | 52,108 | 1,568 | 7,541 | 232 |
 | Sql | 43,499 | 232 | 517 | 592 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,495,988** lines of code across **5997** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.1` (2026-11-20)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 44,646 · **Forks**: 4,457 · **Open issues**: 8,703 · **Contributors**: 816
+- **Stars**: 44,695 · **Forks**: 4,458 · **Open issues**: 8,710 · **Contributors**: 818
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 14823 · **Open PRs**: 592 · **Closed issues**: 7922 · **Open issues**: 781 · **Commits**: 100274
+- **Releases**: 66 · **Merged PRs**: 14839 · **Open PRs**: 627 · **Closed issues**: 7939 · **Open issues**: 771 · **Commits**: 100777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 549 | 392 | 85 | 264 | 2597 |
-| last60d | 2026-10-31 | 1 | 1391 | 526 | 208 | 361 | 7310 |
-| 90d | 2026-10-01 | 2 | 2264 | 576 | 463 | 484 | 12640 |
-| last180d | 2026-07-03 | 4 | 3718 | 591 | 1093 | 591 | 19918 |
-| 360d | 2026-01-04 | 11 | 5687 | 592 | 1563 | 680 | 30774 |
-| last720d | 2025-01-09 | 21 | 8060 | 592 | 2591 | 739 | 47105 |
+| 30d | 2026-12-01 | 0 | 540 | 421 | 99 | 249 | 2656 |
+| last60d | 2026-11-01 | 1 | 1400 | 561 | 221 | 350 | 7388 |
+| 90d | 2026-10-02 | 2 | 2257 | 611 | 456 | 474 | 12720 |
+| last180d | 2026-07-04 | 4 | 3729 | 626 | 1107 | 581 | 19998 |
+| 360d | 2026-01-05 | 11 | 5693 | 627 | 1577 | 670 | 30854 |
+| last720d | 2025-01-10 | 21 | 8070 | 627 | 2606 | 729 | 47531 |
 
 ## Release assets
 
@@ -90,21 +90,6 @@ Total: **1,495,988** lines of code across **5997** files in the top 5 languages.
 | [duckdb-static-libs-windows-mingw.tar.gz](https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-static-libs-windows-mingw.tar.gz) | 34.0 MiB | `native/win/x64` |
 | [libduckdb-src.zip](https://github.com/duckdb/duckdb/releases/download/v2.0.1/libduckdb-src.zip) | 180.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **86** distros on [repology.org](https://repology.org/project/duckdb). **24** are ✅ on the latest upstream release, **37** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.0.0` | ⚠️ outdated |
-| Debian 14 | `2.0.0` | ⚠️ outdated |
-| Arch | `2.0.1` | ✅ latest |
-| Homebrew | `2.0.1` | ✅ latest |
-| Nix unstable | `1.5.5` | ⚠️ outdated |
-| Void | `1.5.6` | ⚠️ outdated |
-| Alpine edge | `1.5.6` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.5.6` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `duckdb` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +99,4 @@ Install metadata for duckdb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:13Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:06:56Z._
